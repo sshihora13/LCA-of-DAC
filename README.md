@@ -228,7 +228,7 @@ The LCA analysis using **ReCiPe 2016 Endpoint (H)** and **EDP (2018)** shows:
 **Course:** Sustainability Assessment (LCA) for Biofuels  
 **Supervisor:** Dr. Liisa Rihko-Struckmann
 
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/satyamshihora/) · [GitHub](https://github.com/sshihora13)
 
 ---
 
